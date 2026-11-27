@@ -13,6 +13,7 @@ Propuesta inicial de 5 × 4 m, con dimensiones editables y cuatro espacios: jueg
 1. Ajusta las dimensiones del rincón.
 2. Selecciona y distribuye los muebles y materiales.
 3. Personaliza los colores y carteles.
-4. Guarda tu trabajo y descarga una imagen para tu presentación.
+4. Pulsa «Guardar en este navegador» para continuar en el mismo navegador, o «Descargar proyecto editable» para conservar un archivo que puedas abrir en otro dispositivo.
+5. Usa «Vista de presentación», «Descargar imagen» o «Descargar lámina» para exponer tu maqueta.
 
-Adapta la propuesta a las indicaciones de tu curso. Usa «Guardar copia» para conservar tu trabajo o abrirlo en otro dispositivo.
+Adapta la propuesta a las indicaciones de tu curso. El guardado local no se sincroniza en internet. Para recuperar un proyecto descargado, utiliza «Abrir proyecto editable». Las imágenes y láminas son para presentar el trabajo y no permiten volver a editar la maqueta.
