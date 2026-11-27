@@ -1,19 +1,18 @@
 # Aula Virtual 3D
 
-Crea y personaliza maquetas digitales de espacios de Educación Inicial.
+Diseña y personaliza tu rincón de juegos interculturales para Educación Inicial.
 
 [**Abrir la aplicación**](https://ing-josaga.github.io/aula-virtual-3d/index.html)
 
-## Elige tu espacio
+## Tu rincón intercultural
 
-- Rincón pedagógico intercultural: propuesta de 5 × 4 m.
-- Aula de Educación Inicial: propuesta de distribución con dimensiones editables.
+Propuesta inicial de 5 × 4 m, con dimensiones editables y cuatro espacios: juegos de la tierra (zona andina), mercado y puntería (zona costera), rondas del mundo (zona de encuentro) y panel de identidad intercultural.
 
 ## Cómo utilizar la aplicación
 
-1. Elige el espacio que deseas diseñar.
-2. Ajusta las dimensiones y selecciona los muebles y materiales.
-3. Personaliza la distribución, los colores y los carteles.
+1. Ajusta las dimensiones del rincón.
+2. Selecciona y distribuye los muebles y materiales.
+3. Personaliza los colores y carteles.
 4. Guarda tu trabajo y descarga una imagen para tu presentación.
 
-Las plantillas son propuestas que puedes adaptar a las indicaciones de tus cursos. Usa «Guardar copia» para conservar tu proyecto o abrirlo en otro dispositivo.
+Adapta la propuesta a las indicaciones de tu curso. Usa «Guardar copia» para conservar tu trabajo o abrirlo en otro dispositivo.
