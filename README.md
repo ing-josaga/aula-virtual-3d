@@ -21,10 +21,10 @@ Funciones previstas: edición de dimensiones, mobiliario y materiales, movimient
 
 ## Publicación
 
-Se prevé publicar el prototipo mediante GitHub Pages desde la rama `main`, en la raíz del repositorio. La publicación todavía no está configurada.
+GitHub Pages está configurado desde la rama `main`, en la raíz del repositorio. Dirección: https://ing-josaga.github.io/aula-virtual-3d/. El despliegue de la versión 0.1 debe verificarse.
 
 ## Estado
 
-Inicialización del repositorio. El prototipo debe incorporarse y probarse en dispositivos móviles antes de considerarse listo para su uso. La realidad virtual inmersiva queda fuera del alcance inicial.
+Versión 0.1: prototipo incorporado en `index.html`, con dos plantillas editables, vista ortográfica, catálogo de 12 objetos, guardado local, respaldo JSON y exportación PNG. Pendientes: pruebas de navegador y de dispositivos móviles antes de considerarse listo para su uso. Las dimensiones del aula completa (7 × 6 m) son referenciales. La realidad virtual inmersiva queda fuera del alcance inicial.
 
 Proyecto independiente del observatorio Chira-Piura.
